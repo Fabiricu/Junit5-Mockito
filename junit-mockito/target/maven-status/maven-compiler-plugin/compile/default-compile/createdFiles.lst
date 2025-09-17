@@ -1,0 +1,7 @@
+com\mobydigital\preacademy\junit_mockito\dto\UserDto.class
+com\mobydigital\preacademy\junit_mockito\repository\UserRepository.class
+com\mobydigital\preacademy\junit_mockito\controller\UserController.class
+com\mobydigital\preacademy\junit_mockito\JunitMockitoApplication.class
+com\mobydigital\preacademy\junit_mockito\repository\PostRepository.class
+com\mobydigital\preacademy\junit_mockito\dto\PostDto.class
+com\mobydigital\preacademy\junit_mockito\service\UserService.class
